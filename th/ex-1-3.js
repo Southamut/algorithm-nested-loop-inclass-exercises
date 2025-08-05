@@ -7,8 +7,20 @@
 */
 
 // Start coding here
-
-console.log(generatePattern(3)); 
+function generatePattern(size) {
+    let result = ""
+    for (let i = 0; i < size; i++) {
+        // console.log(`1loop ${i}`)
+        let star = ""
+        for (let j = size; j > i; j--) {
+            // console.log(j)
+            star += "* "
+        }
+        result = result + star + "\n"
+    }
+    return result
+}
+console.log(generatePattern(3));
 
 /* 
 
@@ -16,10 +28,10 @@ console.log(generatePattern(3));
 * * 
 *  
 
-*/ 
+*/
 
 
-console.log(generatePattern(5)); 
+console.log(generatePattern(5));
 
 /*
 

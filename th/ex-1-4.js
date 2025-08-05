@@ -7,7 +7,20 @@
 */
 
 // Start coding here
-
+function showStudentsData(studentInfo) {
+  let result = ""
+  for (let i = 0; i < studentInfo.length; i++) {
+    // console.log(studentInfo[i])
+    let student = ""
+    for (let data in studentInfo[i]) {
+      // console.log(data)
+      // console.log(studentInfo[i][data])
+      student = student + `${data}: ${studentInfo[i][data]} \n`
+    }
+    result = result + student + "-------------------" + "\n"
+  }
+  return result
+}
 const studentsInfo = [
   { name: "Alice", age: 14, classNumber: 8, favoriteSubject: "Math" },
   { name: "Charlie", age: 15, classNumber: 9, favoriteSubject: "History" },
